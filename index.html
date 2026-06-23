@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNest | Top Tech Gear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Disclaimer Popup -->
+  <div class="disclaimer-overlay" id="disclaimerOverlay">
+    <div class="disclaimer-modal">
+      <button class="disclaimer-close" id="disclaimerClose" aria-label="Close disclaimer">×</button>
+      <h2>⚠️ Demo Site Notice</h2>
+      <p><strong>Please be aware:</strong></p>
+      <ul>
+        <li>This is a <strong>demo website</strong> for visual and demonstration purposes only</li>
+        <li>Not all functionalities are fully implemented</li>
+        <li>Information displayed on this site may not be accurate</li>
+        <li>This site is designed for portfolio/showcase purposes</li>
+      </ul>
+      <button class="btn btn-primary" id="disclaimerAccept">I Understand</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 20L12 4L20 20H4Z" fill="#FFFFFF" />
+            <path d="M12 4L20 20H12V4Z" fill="#4F9D3A" opacity="0.9" />
+          </svg>
+        </span>
+        <span class="logo-text">TechNest</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12C14.7614 12 17 9.76142 17 7C17 4.23858 14.7614 2 12 2C9.23858 2 7 4.23858 7 7C7 9.76142 9.23858 12 12 12Z" stroke="currentColor" stroke-width="2"/><path d="M4 22C4 17.5817 7.58172 14 12 14C16.4183 14 20 17.5817 20 22" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6H21L19 14H8L6 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z" stroke="currentColor" stroke-width="2"/><path d="M18 22C18.5523 22 19 21.5523 19 21C19 20.4477 18.5523 20 18 20C17.4477 20 17 20.4477 17 21C17 21.5523 17.4477 22 18 22Z" stroke="currentColor" stroke-width="2"/></svg>
+          <span class="badge">3</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Discover premium gadgets</span>
+          <h1>Top Tech Gear for Your Lifestyle</h1>
+          <p>Explore the latest gadgets & accessories designed for modern living.</p>
+          <a href="#shop" class="btn btn-primary">Shop Now</a>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <div class="hero-layer hero-watch"></div>
+          <div class="hero-layer hero-headphones"></div>
+          <div class="hero-layer hero-speaker"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">✓</span> Free Shipping on Orders Over $50</div>
+        <div><span class="trust-icon">✓</span> 30-Day Money Back Guarantee</div>
+        <div><span class="trust-icon">✓</span> 24/7 Customer Support</div>
+      </div>
+    </section>
+
+    <section class="section featured-products" id="shop">
+      <div class="container section-heading">
+        <div class="line"></div>
+        <h2>Featured Products</h2>
+        <div class="line"></div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"></div>
+          <div class="product-copy">
+            <div class="tag tag-new">New</div>
+            <h3>Wireless Earbuds</h3>
+            <p>$89.99</p>
+            <a href="#" class="btn btn-secondary">Shop Now</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"></div>
+          <div class="product-copy">
+            <h3>Smartwatch Pro</h3>
+            <p>$199.00</p>
+            <a href="#" class="btn btn-secondary">Shop Now</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"></div>
+          <div class="product-copy">
+            <h3>Portable Bluetooth Speaker</h3>
+            <p>$129.00</p>
+            <a href="#" class="btn btn-secondary">Shop Now</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"></div>
+          <div class="product-copy">
+            <div class="tag tag-sale">Sale</div>
+            <h3>Gaming Mouse</h3>
+            <p><span class="price-old">$89.99</span><span class="price-new">$49.99</span></p>
+            <a href="#" class="btn btn-secondary">Shop Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <div class="container promo-content">
+        <div class="promo-copy">
+          <span class="eyebrow">Workspace essentials</span>
+          <h2>Boost Your Productivity</h2>
+          <p>Essential accessories for work & play with premium design and seamless performance.</p>
+          <a href="#new-arrivals" class="btn btn-primary">Browse Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-grid">
+      <div class="split-card split-left" id="new-arrivals">
+        <div class="split-copy">
+          <span class="eyebrow">Fresh tech</span>
+          <h3>New Arrivals</h3>
+          <p>Explore innovative gadgets built for immersive experiences.</p>
+          <a href="#" class="btn btn-secondary">Shop New</a>
+        </div>
+      </div>
+      <div class="split-card split-right" id="best-sellers">
+        <div class="split-copy">
+          <span class="eyebrow">Top picks</span>
+          <h3>Best Sellers</h3>
+          <p>Find fan-favorite devices with incredible performance and value.</p>
+          <a href="#" class="btn btn-secondary">Shop Bestsellers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-grid">
+        <div class="newsletter-copy">
+          <h2>Join Our Newsletter</h2>
+          <p>Stay ahead with exclusive offers, new releases, and expert tech tips.</p>
+        </div>
+        <form class="newsletter-form" action="#" method="post">
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">F</a>
+          <a href="#" aria-label="Twitter">T</a>
+          <a href="#" aria-label="Google">G</a>
+          <a href="#" aria-label="Instagram">I</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 TechNest. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
